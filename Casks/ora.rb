@@ -1,6 +1,6 @@
 cask "ora" do
-  version "0.2.15"
-  sha256 "43c7e3695c16476738a0e81450b9e50daf266f81dc9d41366bba14fe0aa44435"
+  version "0.2.16"
+  sha256 "9e12cf0e26e7695bf74e6cb2248df8d96e1921b83eebdb7ba243665a88235dc4"
 
   url "https://github.com/the-ora/browser/releases/download/v#{version}/Ora-Browser-#{version}.dmg",
       verified: "github.com/the-ora/browser/"
